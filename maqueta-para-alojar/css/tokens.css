@@ -1,0 +1,66 @@
+/* PC Dreams — generated from tokens.json */
+:root, [data-theme="light"] {
+  --fondo: #ffffff;
+  --superficie: #f3f6fa;
+  --superficie-elevada: #ffffff;
+  --fondo-foto: #ffffff;
+  --linea: #dbe2ec;
+  --borde-control: #7c8aa0;
+  --tinta: #0d1f3c;
+  --tinta-suave: #4a5a72;
+  --azul: #154a8e;
+  --azul-profundo: #0e367c;
+  --azul-tenue: #eaf1fa;
+  --sobre-azul: #ffffff;
+  --lima: #a9b877;
+  --sobre-lima: #0d1f3c;
+  --error: #b42318;
+  --sombra-hover: 0 8px 24px rgba(13, 31, 60, 0.10);
+  --sombra-flotante: 0 24px 48px rgba(13, 31, 60, 0.18);
+}
+[data-theme="dark"] {
+  --fondo: #0b1526;
+  --superficie: #13213a;
+  --superficie-elevada: #182a47;
+  --fondo-foto: #ffffff;
+  --linea: #263756;
+  --borde-control: #6b7e9f;
+  --tinta: #eef3fa;
+  --tinta-suave: #a7b4c8;
+  --azul: #7fa8e6;
+  --azul-profundo: #a9c4ee;
+  --azul-tenue: #16294a;
+  --sobre-azul: #0b1526;
+  --lima: #a9b877;
+  --sobre-lima: #0d1f3c;
+  --error: #f97066;
+  --sombra-hover: 0 8px 24px rgba(0, 0, 0, 0.40);
+  --sombra-flotante: 0 24px 48px rgba(0, 0, 0, 0.55);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --font-sans: "Albert Sans", system-ui, sans-serif;
+}
+.display { font-family: var(--font-sans); font-size: 56px; line-height: 60px; font-weight: 400; letter-spacing: -0.025em; }
+.titulo-1 { font-family: var(--font-sans); font-size: 40px; line-height: 46px; font-weight: 400; letter-spacing: -0.02em; }
+.titulo-2 { font-family: var(--font-sans); font-size: 32px; line-height: 40px; font-weight: 400; letter-spacing: -0.015em; }
+.titulo-3 { font-family: var(--font-sans); font-size: 20px; line-height: 28px; font-weight: 500; }
+.cuerpo { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.cuerpo-fuerte { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 500; }
+.pequeno { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.etiqueta { font-family: var(--font-sans); font-size: 13px; line-height: 16px; font-weight: 500; letter-spacing: 0.01em; }
+.precio-grande { font-family: var(--font-sans); font-size: 32px; line-height: 36px; font-weight: 600; }
+.precio { font-family: var(--font-sans); font-size: 20px; line-height: 24px; font-weight: 600; }
+.precio-anterior { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }

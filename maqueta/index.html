@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es" data-theme="light" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC Dreams · Tienda de tecnología en Quito (propuesta de rediseño)</title>
+<meta name="description" content="Maqueta navegable de la propuesta de rediseño del catálogo en línea de PC Dreams, con sus productos, fotos y precios actuales.">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="PC Dreams · propuesta de rediseño">
+<meta property="og:description" content="Catálogo de tecnología con búsqueda, filtros, comparador y pedido por WhatsApp.">
+<meta property="og:image" content="img/logo-pcdreams.png">
+<link rel="icon" href="img/logo-pcdreams.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/tokens.css?v=15">
+<link rel="stylesheet" href="css/componentes.css?v=15">
+<link rel="stylesheet" href="css/app.css?v=15">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+
+
+<div class="pd-aviso"><span>Retiro en tienda en 24 horas</span><span>Diferido hasta 24 meses con tarjeta</span><span>Envíos a todo el país por Servientrega</span><ul class="redes redes--chica" data-redes="chica" aria-label="Redes de PC Dreams"></ul></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="wrap cabecera__fila">
+    <a class="pd-logo" href="#inicio" aria-label="PC Dreams, inicio"><img src="img/logo-pcdreams.png" alt="PC Dreams, la tecnología de tus sueños" width="102" height="40"></a>
+    <div class="pd-buscador" id="buscador">
+      <svg class="pd-buscador__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="pd-buscador__campo" id="q" type="search" autocomplete="off" placeholder="Busca monitores, impresoras, hubs…" aria-label="Buscar productos" role="combobox" aria-expanded="false" aria-controls="q-lista" aria-autocomplete="list">
+      <ul class="pd-buscador__lista" id="q-lista" role="listbox" hidden></ul>
+    </div>
+    <div class="cabecera__acciones">
+      <button class="pd-btn pd-btn--secundario pd-btn--icono pd-carrito-btn" id="abrir-pedido" type="button" aria-label="Abrir pedido">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></svg>
+        <span class="pd-contador" id="contador" hidden>0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="wrap menu" aria-label="Categorías">
+    <ul id="menu-categorias"></ul>
+  </nav>
+</header>
+
+<main id="principal">
+  <div id="vista-inicio">
+    <section class="hero carrusel" id="carrusel" data-enter aria-roledescription="carrusel" aria-label="Destacados de PC Dreams">
+      <div class="carrusel__escenario" id="carrusel-escenario">
+        <article class="carrusel__diapo is-activa" style="--fondo-diapo: #eaf1fa" aria-roledescription="diapositiva" aria-label="1 de 5">
+          <div class="wrap carrusel__rejilla">
+            <div class="carrusel__texto">
+              <p class="carrusel__antetitulo">PC Dreams</p>
+              <h1 class="carrusel__titulo" id="hero-h">Tienda de tecnología en Quito</h1>
+              <p class="carrusel__sub">Laptops, monitores, impresoras Epson, UPS y accesorios con garantía. Retira en Av. Río Coca y Amazonas en 24 horas o recibe en todo el país.</p>
+              <div class="carrusel__acciones"><a class="pd-btn pd-btn--primario" href="#catalogo">Ver el catálogo <span class="pd-flecha" aria-hidden="true">→</span></a></div>
+            </div>
+            <a class="carrusel__foto" href="#producto-monitor-msi-24-curvo" aria-label="Ver Monitor curvo gamer MSI 24 pulgadas">
+              <img src="img/4kVN5vidriyd5VPmFZHEtw.jpg" alt="Monitor curvo gamer MSI 24 pulgadas" width="900" height="900">
+              <span class="carrusel__etiqueta"><span class="pd-insignia pd-insignia--descuento">−17 %</span><span>Monitor curvo MSI 24" 144 Hz</span><strong class="pd-num">$333.00</strong></span>
+            </a>
+          </div>
+        </article>
+      </div>
+      <button class="carrusel__flecha carrusel__flecha--prev" type="button" data-carrusel="-1" aria-label="Diapositiva anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="carrusel__flecha carrusel__flecha--next" type="button" data-carrusel="1" aria-label="Diapositiva siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      <div class="carrusel__control">
+        <div class="carrusel__puntos" id="carrusel-puntos" role="group" aria-label="Elegir diapositiva"></div>
+        <button class="carrusel__pausa" type="button" id="carrusel-pausa" aria-label="Pausar el carrusel" aria-pressed="false">
+          <svg class="icono-pausa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg class="icono-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+        </button>
+      </div>
+    </section>
+    <div class="wrap hero__pie">
+      <ul class="hero__datos">
+        <li><strong class="pd-num">43</strong> productos en 7 categorías</li>
+        <li><strong class="pd-num">8</strong> ofertas hasta −43 %</li>
+        <li>Diferido a <strong class="pd-num">3, 6, 12</strong> y hasta <strong class="pd-num">24</strong> meses</li>
+      </ul>
+    </div>
+
+    <section class="seccion" id="ofertas" aria-labelledby="ofertas-h">
+      <div class="wrap">
+        <div class="pd-encabezado" data-aparece>
+          <h2 class="pd-encabezado__titulo" id="ofertas-h">Ofertas de esta semana</h2>
+          <p class="pd-encabezado__lado">Precios rebajados en cómputo, energía y hubs. <a class="pd-link" href="#categoria-ofertas">Ver todas las ofertas <span class="pd-flecha">→</span></a></p>
+        </div>
+        <div class="rejilla" id="rejilla-ofertas"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--superficie" id="categorias" aria-labelledby="categorias-h">
+      <div class="wrap">
+        <div class="pd-encabezado" data-aparece>
+          <h2 class="pd-encabezado__titulo" id="categorias-h">Compra por categoría</h2>
+          <p class="pd-encabezado__lado">Del computador de oficina al reloj inteligente.</p>
+        </div>
+        <ul class="categorias" id="rejilla-categorias"></ul>
+      </div>
+    </section>
+
+    <section class="seccion" id="catalogo" aria-labelledby="catalogo-h">
+      <div class="wrap">
+        <div class="pd-encabezado" data-aparece>
+          <h2 class="pd-encabezado__titulo" id="catalogo-h">Catálogo completo</h2>
+          <p class="pd-encabezado__lado" id="conteo" aria-live="polite"></p>
+        </div>
+        <div class="catalogo">
+          <aside class="catalogo__filtros" id="filtros-caja" aria-label="Filtros">
+            <div class="filtros-movil__cabeza"><h2 class="titulo-3">Filtrar</h2><button class="pd-btn pd-btn--texto pd-btn--sm" type="button" id="cerrar-filtros">Listo</button></div>
+            <form class="pd-filtros" id="filtros" onsubmit="return false">
+              <fieldset class="pd-filtros__grupo"><legend>Categoría</legend><div id="f-categorias"></div></fieldset>
+              <fieldset class="pd-filtros__grupo"><legend>Marca</legend><div id="f-marcas"></div></fieldset>
+              <fieldset class="pd-filtros__grupo"><legend>Precio en dólares</legend>
+                <div class="pd-rango"><label>Desde<input class="pd-campo" id="f-min" inputmode="numeric" placeholder="9"></label><label>Hasta<input class="pd-campo" id="f-max" inputmode="numeric" placeholder="413"></label></div>
+              </fieldset>
+              <fieldset class="pd-filtros__grupo"><legend>Mostrar</legend>
+                <label class="pd-check"><input type="checkbox" id="f-ofertas"> Solo ofertas <span class="pd-check__n" id="n-ofertas"></span></label>
+              </fieldset>
+              <button class="pd-btn pd-btn--secundario pd-btn--sm" type="button" id="limpiar">Quitar filtros</button>
+            </form>
+          </aside>
+          <div class="catalogo__resultados">
+            <div class="barra-catalogo">
+              <div class="pd-chips chips-cat" role="group" aria-label="Categoría rápida" id="chips-cat"></div>
+              <div class="barra-catalogo__der">
+                <button class="pd-btn pd-btn--secundario pd-btn--sm solo-movil" type="button" id="abrir-filtros">Filtrar</button>
+                <label class="orden"><span>Ordenar</span>
+                  <select class="pd-campo pd-select" id="orden"><option value="rel">Recomendados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="dto">Mayor descuento</option><option value="az">Nombre A–Z</option></select>
+                </label>
+                <div class="vista" role="group" aria-label="Vista">
+                  <button class="pd-btn pd-btn--secundario pd-btn--icono pd-btn--sm" type="button" data-vista="rejilla" aria-pressed="true" aria-label="Ver en cuadrícula"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></button>
+                  <button class="pd-btn pd-btn--secundario pd-btn--icono pd-btn--sm" type="button" data-vista="lista" aria-pressed="false" aria-label="Ver en lista"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></button>
+                </div>
+              </div>
+            </div>
+            <div class="rejilla" id="rejilla-catalogo"></div>
+            <div class="vacio" id="vacio" hidden>
+              <p class="titulo-3">Ningún producto coincide con esos filtros.</p>
+              <p>Quita un filtro o escríbenos por WhatsApp: la tienda trae equipos bajo pedido.</p>
+              <button class="pd-btn pd-btn--secundario" type="button" data-limpiar>Quitar filtros</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--superficie" id="visita" aria-labelledby="visita-h">
+      <div class="wrap visita">
+        <div data-aparece>
+          <div class="pd-encabezado"><h2 class="pd-encabezado__titulo" id="visita-h">Visítanos en Quito</h2></div>
+          <p class="momento-direccion"><a href="https://www.google.com/maps/search/?api=1&query=Centro+Comercial+Droira+Av.+R%C3%ADo+Coca+y+Amazonas+Quito" target="_blank" rel="noopener">Av. Río Coca y Amazonas, Quito</a></p>
+          <p class="visita__linea">Centro Comercial Droira, un edificio azul con blanco a una cuadra al norte de la Plaza de Toros. Los pedidos en línea se retiran en 24 horas.</p>
+          <p class="visita__redes-titulo">Escríbenos o síguenos</p>
+          <ul class="redes redes--grande" data-redes="grande" aria-label="WhatsApp y redes de PC Dreams"></ul>
+        </div>
+        <div class="visita__columnas" data-aparece style="--d: 120ms">
+          <div>
+            <h3 class="titulo-3">Formas de pago</h3>
+            <ul class="lista-simple">
+              <li>Efectivo, depósito y transferencia</li>
+              <li>Diners, Visa, Mastercard, Discover, Pacificard y Alia, corriente o diferido a 3, 6, 9, 12, 18 y 24 meses</li>
+              <li>Link de pago, PayPal, PayPhone y PayClub</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="titulo-3">Entrega</h3>
+            <ul class="lista-simple">
+              <li>Retiro en el local, plazo de 24 horas</li>
+              <li>Envíos a domicilio y a todo el país por Servientrega</li>
+              <li>Equipos con garantía</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="vista-categoria" hidden></div>
+  <div id="vista-producto" hidden></div>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie__fila">
+    <a class="pd-logo" href="#inicio" aria-label="PC Dreams, inicio"><img src="img/logo-pcdreams.png" alt="PC Dreams" width="102" height="40"></a>
+    <ul class="pie__links" id="pie-categorias"></ul>
+    <ul class="redes redes--mediana" data-redes="mediana" aria-label="Redes de PC Dreams"></ul>
+  </div>
+</footer>
+
+<div class="barra-movil solo-movil" id="barra-movil" hidden>
+  <span><span id="barra-movil-n">0 productos</span><strong class="pd-num" id="barra-movil-total">$0.00</strong></span>
+  <button class="pd-btn pd-btn--primario" type="button" data-abrir-pedido>Ver pedido</button>
+</div>
+
+<div class="pd-comparar-barra comparar-flotante" id="comparar-barra" hidden>
+  <ul class="pd-comparar-barra__fotos" id="comparar-fotos"></ul>
+  <p id="comparar-texto"></p>
+  <button class="pd-btn pd-btn--texto pd-btn--sm" type="button" id="comparar-limpiar">Quitar</button>
+  <button class="pd-btn pd-btn--primario pd-btn--sm" type="button" id="comparar-abrir">Comparar</button>
+</div>
+
+<dialog class="cajon-dialogo" id="dialogo-pedido" aria-labelledby="pedido-h">
+  <aside class="pd-cajon">
+    <div class="pd-cajon__cabeza"><h2 id="pedido-h">Tu pedido</h2><button class="pd-btn pd-btn--texto pd-btn--sm" type="button" data-cerrar>Cerrar</button></div>
+    <ul class="pd-cajon__lista" id="pedido-lista"></ul>
+    <div class="pedido-vacio" id="pedido-vacio"><p class="titulo-3">Tu pedido está vacío.</p><p>Añade productos desde el catálogo y envíalo por WhatsApp cuando esté listo.</p><button class="pd-btn pd-btn--secundario" type="button" data-cerrar data-ir-catalogo>Ver el catálogo</button></div>
+    <div class="pd-cajon__pie" id="pedido-pie">
+      <fieldset class="pd-entrega"><legend class="oculto">Entrega</legend>
+        <label><input type="radio" name="entrega" value="retiro" checked><strong>Retiro en tienda</strong>Av. Río Coca y Amazonas, 24 h</label>
+        <label><input type="radio" name="entrega" value="envio"><strong>Envío nacional</strong>Servientrega, se cotiza</label>
+      </fieldset>
+      <div class="pd-total"><span>Subtotal</span><strong id="pedido-total">$0.00</strong></div>
+      <button class="pd-btn pd-btn--primario pd-btn--bloque" type="button" id="enviar-whatsapp">Enviar pedido por WhatsApp</button>
+      <button class="pd-btn pd-btn--texto pd-btn--sm" type="button" id="vaciar">Vaciar pedido</button>
+    </div>
+  </aside>
+</dialog>
+
+<dialog class="modal" id="dialogo-rapida" aria-labelledby="rapida-h"></dialog>
+<dialog class="modal modal--ancho" id="dialogo-comparar" aria-labelledby="comparar-h"></dialog>
+<dialog class="modal modal--estrecho" id="dialogo-whatsapp" aria-labelledby="wa-h"></dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<div class="wa-flotante" id="wa-flotante">
+  <button class="wa-flotante__btn" type="button" data-whatsapp aria-label="Escríbenos por WhatsApp"></button>
+  <span class="wa-flotante__globo" aria-hidden="true">¿Te ayudamos?</span>
+</div>
+
+<script src="data/products.js?v=15"></script>
+<script src="js/iconos.js?v=15"></script>
+<script src="js/app.js?v=15"></script>
+</body>
+</html>

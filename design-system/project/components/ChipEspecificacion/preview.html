@@ -1,0 +1,20 @@
+<!-- @dsCard group="Comercio" height=128 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>ChipEspecificacion</title></head>
+<body>
+<div class="pd-demo pd-demo--col">
+  <ul class="pd-chips"><li class="pd-chip">24" curvo</li><li class="pd-chip">144 Hz</li><li class="pd-chip">1 ms</li></ul>
+  <div class="pd-chips" role="group" aria-label="Categorías">
+    <button class="pd-chip pd-chip--filtro" type="button" aria-pressed="true">Todo<span class="pd-chip__n">43</span></button>
+    <button class="pd-chip pd-chip--filtro" type="button" aria-pressed="false">Cómputo<span class="pd-chip__n">8</span></button>
+    <button class="pd-chip pd-chip--filtro" type="button" aria-pressed="false">Impresión<span class="pd-chip__n">4</span></button>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.pd-chip--filtro').forEach(function (b) { b.addEventListener('click', function () {
+  document.querySelectorAll('.pd-chip--filtro').forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+}); });
+</script>
+</body>
+</html>

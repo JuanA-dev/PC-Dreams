@@ -1,0 +1,139 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-03T00:33:38Z"
+  },
+  "title": "PC Dreams — Sistema de diseño (propuesta)",
+  "namespace": "PCDreams",
+  "libraries": [],
+  "sections": {},
+  "groups": [
+    "Logos",
+    "Fotos de producto",
+    "Material actual"
+  ],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "logo-pcdreams-recorte.png",
+        "logo-pcdreams-original.jpg"
+      ],
+      "files": {
+        "logo-pcdreams-recorte.png": {
+          "name": "logo-pcdreams-recorte.png",
+          "blob": "ef45342f8d5dac766c291d3a26909459",
+          "size": 352265,
+          "type": "image/png"
+        },
+        "logo-pcdreams-original.jpg": {
+          "name": "logo-pcdreams-original.jpg",
+          "blob": "3ad80c1358afe75f74bacc1e7a09c6de",
+          "size": 167622,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Fotos de producto": {
+      "name": "Fotos de producto",
+      "tile": "m",
+      "order": [
+        "monitor-msi-24-curvo.jpg",
+        "monitor-lenovo-27.jpg",
+        "laptop-hp-15.jpg",
+        "impresora-epson-3en1.jpg",
+        "ssd-kingston-nv3.jpg",
+        "tableta-grafica-010.jpg",
+        "fire-tv-stick-4k-max.jpg",
+        "amazfit-gts-2.jpg",
+        "fossil-grant.jpg"
+      ],
+      "files": {
+        "monitor-msi-24-curvo.jpg": {
+          "name": "monitor-msi-24-curvo.jpg",
+          "blob": "dcb09a7e9eaad2a8ca283b304823b006",
+          "size": 68733,
+          "type": "image/jpeg"
+        },
+        "monitor-lenovo-27.jpg": {
+          "name": "monitor-lenovo-27.jpg",
+          "blob": "c83953b3b3bb932af14f7db15beeecf3",
+          "size": 23166,
+          "type": "image/jpeg"
+        },
+        "laptop-hp-15.jpg": {
+          "name": "laptop-hp-15.jpg",
+          "blob": "14c4f6cabf3539be0b611bd51d839dbe",
+          "size": 60590,
+          "type": "image/jpeg"
+        },
+        "impresora-epson-3en1.jpg": {
+          "name": "impresora-epson-3en1.jpg",
+          "blob": "93ad9edc0664ba7617254a8708e4506f",
+          "size": 41113,
+          "type": "image/jpeg"
+        },
+        "ssd-kingston-nv3.jpg": {
+          "name": "ssd-kingston-nv3.jpg",
+          "blob": "670129341e120a1244a6484c1b6b69a0",
+          "size": 26107,
+          "type": "image/jpeg"
+        },
+        "tableta-grafica-010.jpg": {
+          "name": "tableta-grafica-010.jpg",
+          "blob": "ce1b7876b88269bb3c5d27159e20f8d3",
+          "size": 57301,
+          "type": "image/jpeg"
+        },
+        "fire-tv-stick-4k-max.jpg": {
+          "name": "fire-tv-stick-4k-max.jpg",
+          "blob": "51bd8b9c8b627658e73c8a878c2a138c",
+          "size": 38606,
+          "type": "image/jpeg"
+        },
+        "amazfit-gts-2.jpg": {
+          "name": "amazfit-gts-2.jpg",
+          "blob": "37e9fd8eefa9511d67fc2c7a9ea04fef",
+          "size": 41485,
+          "type": "image/jpeg"
+        },
+        "fossil-grant.jpg": {
+          "name": "fossil-grant.jpg",
+          "blob": "0a8f7c0974c0f6480fac14478f35c896",
+          "size": 55855,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Material actual": {
+      "name": "Material actual",
+      "tile": "l",
+      "order": [
+        "banner-regreso-a-clases.jpg",
+        "flyer-neon-monitor-msi.jpg"
+      ],
+      "files": {
+        "banner-regreso-a-clases.jpg": {
+          "name": "banner-regreso-a-clases.jpg",
+          "blob": "8c6e61b6dee0e85703208e5223634dfe",
+          "size": 175411,
+          "type": "image/jpeg"
+        },
+        "flyer-neon-monitor-msi.jpg": {
+          "name": "flyer-neon-monitor-msi.jpg",
+          "blob": "3f28f7dea1f3302cc01e08247fc536a1",
+          "size": 137605,
+          "type": "image/jpeg"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  }
+}

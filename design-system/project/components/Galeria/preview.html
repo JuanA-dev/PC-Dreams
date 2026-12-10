@@ -1,0 +1,28 @@
+<!-- @dsCard group="Comercio" height=460 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Galeria</title></head>
+<body>
+<div style="padding:24px;max-width:460px">
+  <div class="pd-galeria">
+    <ul class="pd-galeria__miniaturas">
+      <li><button type="button" aria-current="true" aria-label="Foto 1"><img src="/_blob/dcb09a7e9eaad2a8ca283b304823b006" alt=""></button></li>
+      <li><button type="button" aria-label="Foto 2"><img src="/_blob/c83953b3b3bb932af14f7db15beeecf3" alt=""></button></li>
+      <li><button type="button" aria-label="Foto 3"><img src="/_blob/14c4f6cabf3539be0b611bd51d839dbe" alt=""></button></li>
+    </ul>
+    <div class="pd-galeria__principal" role="button" tabindex="0" aria-label="Acercar foto"><img src="/_blob/dcb09a7e9eaad2a8ca283b304823b006" alt="Monitor curvo gamer MSI 24 pulgadas"></div>
+  </div>
+</div>
+<script>
+var main = document.querySelector('.pd-galeria__principal'), big = main.querySelector('img');
+document.querySelectorAll('.pd-galeria__miniaturas button').forEach(function (b) { b.addEventListener('click', function () {
+  document.querySelectorAll('.pd-galeria__miniaturas button').forEach(function (o) { o.setAttribute('aria-current', String(o === b)); });
+  big.src = b.querySelector('img').src; main.classList.remove('is-zoom');
+}); });
+function zoom() { main.classList.toggle('is-zoom'); }
+main.addEventListener('click', zoom);
+main.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); zoom(); } });
+main.addEventListener('mousemove', function (e) { var r = main.getBoundingClientRect(); big.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + '% ' + ((e.clientY - r.top) / r.height * 100) + '%'; });
+</script>
+</body>
+</html>

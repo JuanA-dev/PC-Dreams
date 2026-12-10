@@ -1,0 +1,23 @@
+<!-- @dsCard group="Comercio" height=96 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Cantidad</title></head>
+<body>
+<div class="pd-demo">
+  <div class="pd-cantidad" role="group" aria-label="Cantidad">
+    <button type="button" aria-label="Quitar uno" disabled>−</button><output aria-live="polite">1</output><button type="button" aria-label="Agregar uno">+</button>
+  </div>
+  <div class="pd-cantidad pd-cantidad--sm" role="group" aria-label="Cantidad">
+    <button type="button" aria-label="Quitar uno">−</button><output aria-live="polite">2</output><button type="button" aria-label="Agregar uno">+</button>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.pd-cantidad').forEach(function (g) {
+  var out = g.querySelector('output'), b = g.querySelectorAll('button');
+  function set(n) { n = Math.max(1, Math.min(9, n)); out.textContent = n; b[0].disabled = n === 1; b[1].disabled = n === 9; }
+  b[0].addEventListener('click', function () { set(+out.textContent - 1); });
+  b[1].addEventListener('click', function () { set(+out.textContent + 1); });
+});
+</script>
+</body>
+</html>

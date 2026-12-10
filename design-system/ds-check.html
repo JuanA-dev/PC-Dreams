@@ -1,0 +1,664 @@
+<!doctype html><meta charset="utf-8"><title>Control del sistema</title><style>body{font:14px system-ui;margin:24px;background:#eee}h2{font-size:14px;margin:24px 0 6px}</style><section><h2>Cover · light</h2><iframe style="width:960px;height:308px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard height=288 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;title&gt;PC Dreams&lt;/title&gt;
+&lt;style&gt;
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: var(--tinta); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .azul { fill: var(--azul); }
+  .profundo { fill: var(--azul-profundo); }
+  .tinta { fill: var(--tinta); }
+  .lima { fill: var(--lima); }
+  .corte { fill: var(--fondo); }
+  .blk { rx: var(--radius-md); }
+  .words { position: absolute; left: var(--space-7); bottom: var(--space-6); max-width: 440px; }
+  .name { margin: 0; font-size: 104px; line-height: .95; font-weight: 400; letter-spacing: -0.03em; color: var(--tinta); }
+  .tag { margin: var(--space-3) 0 0 4px; font-size: 14px; line-height: 20px; color: var(--tinta-suave); }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;cover&quot;&gt;
+&lt;div class=&quot;art&quot; aria-hidden=&quot;true&quot;&gt;
+&lt;svg viewBox=&quot;0 0 480 288&quot; width=&quot;480&quot; height=&quot;288&quot;&gt;
+&lt;!--
+  blocks      azul pill 432×160 bleeding off the right (rx 80 = half its short side) · azul-profundo disc r 64 at the pill&#x27;s left end · tinta 176×80 radius-md bleeding off the bottom-right · lima 176×6 strip — about 30% of 960×288
+  arrangement the logo itself, taken apart: one wide pill with a deeper disc seated in its left end, the lime rule beneath the &quot;word&quot;, a dark slab anchoring the corner
+  pattern     discs and pills, from the logo&#x27;s own shapes (a disc inside a pill, radius-pill everywhere): three fondo pills cut into the azul pill like lines of type, twelve lima discs r 4 at a space-4 pitch trailing the rule
+  scales      sides in space-4 multiples (16); disc and pill ends = radius-pill (half the short side); slab corner radius-md; pitch space-4
+--&gt;
+&lt;rect class=&quot;azul&quot; x=&quot;48&quot; y=&quot;40&quot; width=&quot;480&quot; height=&quot;160&quot; rx=&quot;80&quot;/&gt;
+&lt;circle class=&quot;profundo&quot; cx=&quot;128&quot; cy=&quot;120&quot; r=&quot;64&quot;/&gt;
+&lt;rect class=&quot;corte&quot; x=&quot;224&quot; y=&quot;88&quot; width=&quot;160&quot; height=&quot;16&quot; rx=&quot;8&quot;/&gt;
+&lt;rect class=&quot;corte&quot; x=&quot;224&quot; y=&quot;120&quot; width=&quot;112&quot; height=&quot;16&quot; rx=&quot;8&quot;/&gt;
+&lt;rect class=&quot;lima&quot; x=&quot;224&quot; y=&quot;152&quot; width=&quot;176&quot; height=&quot;6&quot; rx=&quot;3&quot;/&gt;
+&lt;rect class=&quot;tinta blk&quot; x=&quot;304&quot; y=&quot;224&quot; width=&quot;192&quot; height=&quot;80&quot; rx=&quot;12&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;52&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;68&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;84&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;100&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;116&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;132&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;148&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;164&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;180&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;196&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;212&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;228&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;div class=&quot;words&quot;&gt;
+&lt;h1 class=&quot;name&quot;&gt;PC&lt;br&gt;Dreams&lt;/h1&gt;
+&lt;p class=&quot;tag&quot;&gt;La tecnología de tus sueños.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Cover · dark</h2><iframe style="width:960px;height:308px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard height=288 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;title&gt;PC Dreams&lt;/title&gt;
+&lt;style&gt;
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: var(--tinta); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .azul { fill: var(--azul); }
+  .profundo { fill: var(--azul-profundo); }
+  .tinta { fill: var(--tinta); }
+  .lima { fill: var(--lima); }
+  .corte { fill: var(--fondo); }
+  .blk { rx: var(--radius-md); }
+  .words { position: absolute; left: var(--space-7); bottom: var(--space-6); max-width: 440px; }
+  .name { margin: 0; font-size: 104px; line-height: .95; font-weight: 400; letter-spacing: -0.03em; color: var(--tinta); }
+  .tag { margin: var(--space-3) 0 0 4px; font-size: 14px; line-height: 20px; color: var(--tinta-suave); }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;cover&quot;&gt;
+&lt;div class=&quot;art&quot; aria-hidden=&quot;true&quot;&gt;
+&lt;svg viewBox=&quot;0 0 480 288&quot; width=&quot;480&quot; height=&quot;288&quot;&gt;
+&lt;!--
+  blocks      azul pill 432×160 bleeding off the right (rx 80 = half its short side) · azul-profundo disc r 64 at the pill&#x27;s left end · tinta 176×80 radius-md bleeding off the bottom-right · lima 176×6 strip — about 30% of 960×288
+  arrangement the logo itself, taken apart: one wide pill with a deeper disc seated in its left end, the lime rule beneath the &quot;word&quot;, a dark slab anchoring the corner
+  pattern     discs and pills, from the logo&#x27;s own shapes (a disc inside a pill, radius-pill everywhere): three fondo pills cut into the azul pill like lines of type, twelve lima discs r 4 at a space-4 pitch trailing the rule
+  scales      sides in space-4 multiples (16); disc and pill ends = radius-pill (half the short side); slab corner radius-md; pitch space-4
+--&gt;
+&lt;rect class=&quot;azul&quot; x=&quot;48&quot; y=&quot;40&quot; width=&quot;480&quot; height=&quot;160&quot; rx=&quot;80&quot;/&gt;
+&lt;circle class=&quot;profundo&quot; cx=&quot;128&quot; cy=&quot;120&quot; r=&quot;64&quot;/&gt;
+&lt;rect class=&quot;corte&quot; x=&quot;224&quot; y=&quot;88&quot; width=&quot;160&quot; height=&quot;16&quot; rx=&quot;8&quot;/&gt;
+&lt;rect class=&quot;corte&quot; x=&quot;224&quot; y=&quot;120&quot; width=&quot;112&quot; height=&quot;16&quot; rx=&quot;8&quot;/&gt;
+&lt;rect class=&quot;lima&quot; x=&quot;224&quot; y=&quot;152&quot; width=&quot;176&quot; height=&quot;6&quot; rx=&quot;3&quot;/&gt;
+&lt;rect class=&quot;tinta blk&quot; x=&quot;304&quot; y=&quot;224&quot; width=&quot;192&quot; height=&quot;80&quot; rx=&quot;12&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;52&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;68&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;84&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;100&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;116&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;132&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;148&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;164&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;180&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;circle class=&quot;lima&quot; cx=&quot;196&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;212&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;&lt;circle class=&quot;lima&quot; cx=&quot;228&quot; cy=&quot;248&quot; r=&quot;4&quot;/&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;div class=&quot;words&quot;&gt;
+&lt;h1 class=&quot;name&quot;&gt;PC&lt;br&gt;Dreams&lt;/h1&gt;
+&lt;p class=&quot;tag&quot;&gt;La tecnología de tus sueños.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Boton · light</h2><iframe style="width:960px;height:140px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Acciones&quot; height=120 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Boton&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario&quot; type=&quot;button&quot;&gt;Añadir al pedido&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--secundario&quot; type=&quot;button&quot;&gt;Ver ficha técnica&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--texto&quot; type=&quot;button&quot;&gt;Comparar&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--secundario pd-btn--icono&quot; type=&quot;button&quot; aria-label=&quot;Abrir pedido&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2&quot;/&gt;&lt;circle cx=&quot;9.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;17.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario&quot; type=&quot;button&quot; disabled&gt;Agotado&lt;/button&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Boton · dark</h2><iframe style="width:960px;height:140px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Acciones&quot; height=120 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Boton&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario&quot; type=&quot;button&quot;&gt;Añadir al pedido&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--secundario&quot; type=&quot;button&quot;&gt;Ver ficha técnica&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--texto&quot; type=&quot;button&quot;&gt;Comparar&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--secundario pd-btn--icono&quot; type=&quot;button&quot; aria-label=&quot;Abrir pedido&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2&quot;/&gt;&lt;circle cx=&quot;9.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;17.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+  &lt;button class=&quot;pd-btn pd-btn--primario&quot; type=&quot;button&quot; disabled&gt;Agotado&lt;/button&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Buscador · light</h2><iframe style="width:960px;height:380px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Navegación&quot; height=360 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Buscador&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px&quot;&gt;
+  &lt;div class=&quot;pd-buscador&quot;&gt;
+    &lt;svg class=&quot;pd-buscador__icono&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;7&quot;/&gt;&lt;path d=&quot;m20 20-3.5-3.5&quot;/&gt;&lt;/svg&gt;
+    &lt;input class=&quot;pd-buscador__campo&quot; type=&quot;search&quot; value=&quot;moni&quot; aria-label=&quot;Buscar productos&quot; aria-expanded=&quot;true&quot; aria-controls=&quot;r&quot;&gt;
+    &lt;ul class=&quot;pd-buscador__lista&quot; id=&quot;r&quot; role=&quot;listbox&quot;&gt;
+      &lt;li class=&quot;pd-buscador__item&quot; role=&quot;option&quot; aria-selected=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;span&gt;&lt;mark&gt;Moni&lt;/mark&gt;tor curvo gamer MSI 24&quot; 144 Hz&lt;/span&gt;&lt;span class=&quot;pd-num&quot;&gt;$333.00&lt;/span&gt;&lt;/li&gt;
+      &lt;li class=&quot;pd-buscador__item&quot; role=&quot;option&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;&lt;span&gt;&lt;mark&gt;Moni&lt;/mark&gt;tor gamer Lenovo 27&quot; IPS 144 Hz&lt;/span&gt;&lt;span class=&quot;pd-num&quot;&gt;$373.00&lt;/span&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Buscador · dark</h2><iframe style="width:960px;height:380px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Navegación&quot; height=360 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Buscador&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px&quot;&gt;
+  &lt;div class=&quot;pd-buscador&quot;&gt;
+    &lt;svg class=&quot;pd-buscador__icono&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;7&quot;/&gt;&lt;path d=&quot;m20 20-3.5-3.5&quot;/&gt;&lt;/svg&gt;
+    &lt;input class=&quot;pd-buscador__campo&quot; type=&quot;search&quot; value=&quot;moni&quot; aria-label=&quot;Buscar productos&quot; aria-expanded=&quot;true&quot; aria-controls=&quot;r&quot;&gt;
+    &lt;ul class=&quot;pd-buscador__lista&quot; id=&quot;r&quot; role=&quot;listbox&quot;&gt;
+      &lt;li class=&quot;pd-buscador__item&quot; role=&quot;option&quot; aria-selected=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;span&gt;&lt;mark&gt;Moni&lt;/mark&gt;tor curvo gamer MSI 24&quot; 144 Hz&lt;/span&gt;&lt;span class=&quot;pd-num&quot;&gt;$333.00&lt;/span&gt;&lt;/li&gt;
+      &lt;li class=&quot;pd-buscador__item&quot; role=&quot;option&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;&lt;span&gt;&lt;mark&gt;Moni&lt;/mark&gt;tor gamer Lenovo 27&quot; IPS 144 Hz&lt;/span&gt;&lt;span class=&quot;pd-num&quot;&gt;$373.00&lt;/span&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Cabecera · light</h2><iframe style="width:960px;height:190px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estructura&quot; height=170 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Cabecera&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-aviso&quot;&gt;&lt;span&gt;Retiro en tienda en 24 horas&lt;/span&gt;&lt;span&gt;Diferido hasta 24 meses con tarjeta&lt;/span&gt;&lt;span&gt;Envíos a todo el país&lt;/span&gt;&lt;/div&gt;
+&lt;header class=&quot;pd-cabecera&quot;&gt;
+  &lt;a class=&quot;pd-logo&quot; href=&quot;#&quot; aria-label=&quot;PC Dreams, inicio&quot;&gt;&lt;img src=&quot;project/assets/Logos/logo-pcdreams-recorte.png&quot; alt=&quot;PC Dreams, la tecnología de tus sueños&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-buscador&quot;&gt;&lt;svg class=&quot;pd-buscador__icono&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;7&quot;/&gt;&lt;path d=&quot;m20 20-3.5-3.5&quot;/&gt;&lt;/svg&gt;&lt;input class=&quot;pd-buscador__campo&quot; type=&quot;search&quot; placeholder=&quot;Busca monitores, impresoras, hubs…&quot; aria-label=&quot;Buscar productos&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-cabecera__acciones&quot;&gt;&lt;button class=&quot;pd-btn pd-btn--secundario pd-btn--icono pd-carrito-btn&quot; type=&quot;button&quot; aria-label=&quot;Abrir pedido, 3 productos&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2&quot;/&gt;&lt;circle cx=&quot;9.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;17.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;/svg&gt;&lt;span class=&quot;pd-contador&quot;&gt;3&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;
+&lt;/header&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Cabecera · dark</h2><iframe style="width:960px;height:190px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estructura&quot; height=170 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Cabecera&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-aviso&quot;&gt;&lt;span&gt;Retiro en tienda en 24 horas&lt;/span&gt;&lt;span&gt;Diferido hasta 24 meses con tarjeta&lt;/span&gt;&lt;span&gt;Envíos a todo el país&lt;/span&gt;&lt;/div&gt;
+&lt;header class=&quot;pd-cabecera&quot;&gt;
+  &lt;a class=&quot;pd-logo&quot; href=&quot;#&quot; aria-label=&quot;PC Dreams, inicio&quot;&gt;&lt;img src=&quot;project/assets/Logos/logo-pcdreams-recorte.png&quot; alt=&quot;PC Dreams, la tecnología de tus sueños&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-buscador&quot;&gt;&lt;svg class=&quot;pd-buscador__icono&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;7&quot;/&gt;&lt;path d=&quot;m20 20-3.5-3.5&quot;/&gt;&lt;/svg&gt;&lt;input class=&quot;pd-buscador__campo&quot; type=&quot;search&quot; placeholder=&quot;Busca monitores, impresoras, hubs…&quot; aria-label=&quot;Buscar productos&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-cabecera__acciones&quot;&gt;&lt;button class=&quot;pd-btn pd-btn--secundario pd-btn--icono pd-carrito-btn&quot; type=&quot;button&quot; aria-label=&quot;Abrir pedido, 3 productos&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2&quot;/&gt;&lt;circle cx=&quot;9.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;circle cx=&quot;17.5&quot; cy=&quot;20&quot; r=&quot;1.2&quot;/&gt;&lt;/svg&gt;&lt;span class=&quot;pd-contador&quot;&gt;3&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;
+&lt;/header&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>CajonPedido · light</h2><iframe style="width:960px;height:660px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=640 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;CajonPedido&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;background:var(--superficie);display:flex;justify-content:flex-end&quot;&gt;
+&lt;aside class=&quot;pd-cajon&quot; aria-label=&quot;Tu pedido&quot; style=&quot;height:592px&quot;&gt;
+  &lt;div class=&quot;pd-cajon__cabeza&quot;&gt;&lt;h2&gt;Tu pedido · 2 productos&lt;/h2&gt;&lt;button class=&quot;pd-btn pd-btn--texto pd-btn--sm&quot; type=&quot;button&quot;&gt;Cerrar&lt;/button&gt;&lt;/div&gt;
+  &lt;ul class=&quot;pd-cajon__lista&quot;&gt;
+    &lt;li class=&quot;pd-linea&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/impresora-epson-3en1.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;p class=&quot;pd-linea__nombre&quot;&gt;Impresora Epson 3 en 1 inalámbrica&lt;/p&gt;&lt;p class=&quot;pd-linea__variante&quot;&gt;Con resma A4 y 4 tintas&lt;/p&gt;
+      &lt;div class=&quot;pd-linea__fila&quot;&gt;&lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot;&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot; disabled&gt;−&lt;/button&gt;&lt;output&gt;1&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;&lt;/div&gt;&lt;span class=&quot;pd-num&quot; style=&quot;font-weight:600&quot;&gt;$293.00&lt;/span&gt;&lt;/div&gt;
+      &lt;button class=&quot;pd-linea__quitar&quot; type=&quot;button&quot;&gt;Quitar&lt;/button&gt;&lt;/div&gt;&lt;/li&gt;
+    &lt;li class=&quot;pd-linea&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/fire-tv-stick-4k-max.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;p class=&quot;pd-linea__nombre&quot;&gt;Amazon Fire TV Stick 4K Max&lt;/p&gt;
+      &lt;div class=&quot;pd-linea__fila&quot;&gt;&lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot;&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot;&gt;−&lt;/button&gt;&lt;output&gt;2&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;&lt;/div&gt;&lt;span class=&quot;pd-num&quot; style=&quot;font-weight:600&quot;&gt;$134.00&lt;/span&gt;&lt;/div&gt;
+      &lt;button class=&quot;pd-linea__quitar&quot; type=&quot;button&quot;&gt;Quitar&lt;/button&gt;&lt;/div&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;div class=&quot;pd-cajon__pie&quot;&gt;
+    &lt;fieldset class=&quot;pd-entrega&quot;&gt;&lt;legend class=&quot;sr&quot; style=&quot;position:absolute;left:-9999px&quot;&gt;Entrega&lt;/legend&gt;
+      &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; checked&gt;&lt;strong&gt;Retiro en tienda&lt;/strong&gt;Av. Río Coca y Amazonas, 24 h&lt;/label&gt;
+      &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot;&gt;&lt;strong&gt;Envío nacional&lt;/strong&gt;Servientrega, se cotiza&lt;/label&gt;
+    &lt;/fieldset&gt;
+    &lt;div class=&quot;pd-total&quot;&gt;&lt;span&gt;Subtotal&lt;/span&gt;&lt;strong&gt;$427.00&lt;/strong&gt;&lt;/div&gt;
+    &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--bloque&quot; type=&quot;button&quot;&gt;Enviar pedido por WhatsApp&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>CajonPedido · dark</h2><iframe style="width:960px;height:660px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=640 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;CajonPedido&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;background:var(--superficie);display:flex;justify-content:flex-end&quot;&gt;
+&lt;aside class=&quot;pd-cajon&quot; aria-label=&quot;Tu pedido&quot; style=&quot;height:592px&quot;&gt;
+  &lt;div class=&quot;pd-cajon__cabeza&quot;&gt;&lt;h2&gt;Tu pedido · 2 productos&lt;/h2&gt;&lt;button class=&quot;pd-btn pd-btn--texto pd-btn--sm&quot; type=&quot;button&quot;&gt;Cerrar&lt;/button&gt;&lt;/div&gt;
+  &lt;ul class=&quot;pd-cajon__lista&quot;&gt;
+    &lt;li class=&quot;pd-linea&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/impresora-epson-3en1.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;p class=&quot;pd-linea__nombre&quot;&gt;Impresora Epson 3 en 1 inalámbrica&lt;/p&gt;&lt;p class=&quot;pd-linea__variante&quot;&gt;Con resma A4 y 4 tintas&lt;/p&gt;
+      &lt;div class=&quot;pd-linea__fila&quot;&gt;&lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot;&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot; disabled&gt;−&lt;/button&gt;&lt;output&gt;1&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;&lt;/div&gt;&lt;span class=&quot;pd-num&quot; style=&quot;font-weight:600&quot;&gt;$293.00&lt;/span&gt;&lt;/div&gt;
+      &lt;button class=&quot;pd-linea__quitar&quot; type=&quot;button&quot;&gt;Quitar&lt;/button&gt;&lt;/div&gt;&lt;/li&gt;
+    &lt;li class=&quot;pd-linea&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/fire-tv-stick-4k-max.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;p class=&quot;pd-linea__nombre&quot;&gt;Amazon Fire TV Stick 4K Max&lt;/p&gt;
+      &lt;div class=&quot;pd-linea__fila&quot;&gt;&lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot;&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot;&gt;−&lt;/button&gt;&lt;output&gt;2&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;&lt;/div&gt;&lt;span class=&quot;pd-num&quot; style=&quot;font-weight:600&quot;&gt;$134.00&lt;/span&gt;&lt;/div&gt;
+      &lt;button class=&quot;pd-linea__quitar&quot; type=&quot;button&quot;&gt;Quitar&lt;/button&gt;&lt;/div&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;div class=&quot;pd-cajon__pie&quot;&gt;
+    &lt;fieldset class=&quot;pd-entrega&quot;&gt;&lt;legend class=&quot;sr&quot; style=&quot;position:absolute;left:-9999px&quot;&gt;Entrega&lt;/legend&gt;
+      &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot; checked&gt;&lt;strong&gt;Retiro en tienda&lt;/strong&gt;Av. Río Coca y Amazonas, 24 h&lt;/label&gt;
+      &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;e&quot;&gt;&lt;strong&gt;Envío nacional&lt;/strong&gt;Servientrega, se cotiza&lt;/label&gt;
+    &lt;/fieldset&gt;
+    &lt;div class=&quot;pd-total&quot;&gt;&lt;span&gt;Subtotal&lt;/span&gt;&lt;strong&gt;$427.00&lt;/strong&gt;&lt;/div&gt;
+    &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--bloque&quot; type=&quot;button&quot;&gt;Enviar pedido por WhatsApp&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Cantidad · light</h2><iframe style="width:960px;height:116px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=96 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Cantidad&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;div class=&quot;pd-cantidad&quot; role=&quot;group&quot; aria-label=&quot;Cantidad&quot;&gt;
+    &lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot; disabled&gt;−&lt;/button&gt;&lt;output aria-live=&quot;polite&quot;&gt;1&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot; role=&quot;group&quot; aria-label=&quot;Cantidad&quot;&gt;
+    &lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot;&gt;−&lt;/button&gt;&lt;output aria-live=&quot;polite&quot;&gt;2&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+document.querySelectorAll(&#x27;.pd-cantidad&#x27;).forEach(function (g) {
+  var out = g.querySelector(&#x27;output&#x27;), b = g.querySelectorAll(&#x27;button&#x27;);
+  function set(n) { n = Math.max(1, Math.min(9, n)); out.textContent = n; b[0].disabled = n === 1; b[1].disabled = n === 9; }
+  b[0].addEventListener(&#x27;click&#x27;, function () { set(+out.textContent - 1); });
+  b[1].addEventListener(&#x27;click&#x27;, function () { set(+out.textContent + 1); });
+});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Cantidad · dark</h2><iframe style="width:960px;height:116px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=96 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Cantidad&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;div class=&quot;pd-cantidad&quot; role=&quot;group&quot; aria-label=&quot;Cantidad&quot;&gt;
+    &lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot; disabled&gt;−&lt;/button&gt;&lt;output aria-live=&quot;polite&quot;&gt;1&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pd-cantidad pd-cantidad--sm&quot; role=&quot;group&quot; aria-label=&quot;Cantidad&quot;&gt;
+    &lt;button type=&quot;button&quot; aria-label=&quot;Quitar uno&quot;&gt;−&lt;/button&gt;&lt;output aria-live=&quot;polite&quot;&gt;2&lt;/output&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Agregar uno&quot;&gt;+&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+document.querySelectorAll(&#x27;.pd-cantidad&#x27;).forEach(function (g) {
+  var out = g.querySelector(&#x27;output&#x27;), b = g.querySelectorAll(&#x27;button&#x27;);
+  function set(n) { n = Math.max(1, Math.min(9, n)); out.textContent = n; b[0].disabled = n === 1; b[1].disabled = n === 9; }
+  b[0].addEventListener(&#x27;click&#x27;, function () { set(+out.textContent - 1); });
+  b[1].addEventListener(&#x27;click&#x27;, function () { set(+out.textContent + 1); });
+});
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>ChipEspecificacion · light</h2><iframe style="width:960px;height:148px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=128 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;ChipEspecificacion&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;24&quot; curvo&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;144 Hz&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;1 ms&lt;/li&gt;&lt;/ul&gt;
+  &lt;div class=&quot;pd-chips&quot; role=&quot;group&quot; aria-label=&quot;Categorías&quot;&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;true&quot;&gt;Todo&lt;span class=&quot;pd-chip__n&quot;&gt;43&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Cómputo&lt;span class=&quot;pd-chip__n&quot;&gt;8&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Impresión&lt;span class=&quot;pd-chip__n&quot;&gt;4&lt;/span&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+document.querySelectorAll(&#x27;.pd-chip--filtro&#x27;).forEach(function (b) { b.addEventListener(&#x27;click&#x27;, function () {
+  document.querySelectorAll(&#x27;.pd-chip--filtro&#x27;).forEach(function (o) { o.setAttribute(&#x27;aria-pressed&#x27;, String(o === b)); });
+}); });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>ChipEspecificacion · dark</h2><iframe style="width:960px;height:148px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=128 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;ChipEspecificacion&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;24&quot; curvo&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;144 Hz&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;1 ms&lt;/li&gt;&lt;/ul&gt;
+  &lt;div class=&quot;pd-chips&quot; role=&quot;group&quot; aria-label=&quot;Categorías&quot;&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;true&quot;&gt;Todo&lt;span class=&quot;pd-chip__n&quot;&gt;43&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Cómputo&lt;span class=&quot;pd-chip__n&quot;&gt;8&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;pd-chip pd-chip--filtro&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Impresión&lt;span class=&quot;pd-chip__n&quot;&gt;4&lt;/span&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+document.querySelectorAll(&#x27;.pd-chip--filtro&#x27;).forEach(function (b) { b.addEventListener(&#x27;click&#x27;, function () {
+  document.querySelectorAll(&#x27;.pd-chip--filtro&#x27;).forEach(function (o) { o.setAttribute(&#x27;aria-pressed&#x27;, String(o === b)); });
+}); });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Comparador · light</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Comparador&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;div class=&quot;pd-comparar-barra&quot;&gt;
+    &lt;ul class=&quot;pd-comparar-barra__fotos&quot;&gt;&lt;li&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;MSI 24&quot;&gt;&lt;/li&gt;&lt;li&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;Lenovo 27&quot;&gt;&lt;/li&gt;&lt;li class=&quot;pd-comparar-barra__vacio&quot; aria-hidden=&quot;true&quot;&gt;&lt;/li&gt;&lt;/ul&gt;
+    &lt;p&gt;2 de 3 para comparar&lt;/p&gt;
+    &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Comparar 2 productos&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;table class=&quot;pd-tabla-comparar&quot; style=&quot;max-width:620px&quot;&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;&lt;span style=&quot;position:absolute;left:-9999px&quot;&gt;Dato&lt;/span&gt;&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;Monitor curvo gamer MSI 24&quot;&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;Monitor gamer Lenovo 27&quot;&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Precio&lt;/th&gt;&lt;td&gt;$333.00&lt;/td&gt;&lt;td&gt;$373.00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr class=&quot;is-diferente&quot;&gt;&lt;th scope=&quot;row&quot;&gt;Tamaño&lt;/th&gt;&lt;td&gt;24&quot; curvo R1800&lt;/td&gt;&lt;td&gt;27&quot; IPS&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Frecuencia&lt;/th&gt;&lt;td&gt;144 Hz&lt;/td&gt;&lt;td&gt;144 Hz&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr class=&quot;is-diferente&quot;&gt;&lt;th scope=&quot;row&quot;&gt;Puertos&lt;/th&gt;&lt;td&gt;HDMI, DVI, DisplayPort&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Comparador · dark</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Comparador&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;div class=&quot;pd-comparar-barra&quot;&gt;
+    &lt;ul class=&quot;pd-comparar-barra__fotos&quot;&gt;&lt;li&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;MSI 24&quot;&gt;&lt;/li&gt;&lt;li&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;Lenovo 27&quot;&gt;&lt;/li&gt;&lt;li class=&quot;pd-comparar-barra__vacio&quot; aria-hidden=&quot;true&quot;&gt;&lt;/li&gt;&lt;/ul&gt;
+    &lt;p&gt;2 de 3 para comparar&lt;/p&gt;
+    &lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Comparar 2 productos&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;table class=&quot;pd-tabla-comparar&quot; style=&quot;max-width:620px&quot;&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;&lt;span style=&quot;position:absolute;left:-9999px&quot;&gt;Dato&lt;/span&gt;&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;Monitor curvo gamer MSI 24&quot;&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;Monitor gamer Lenovo 27&quot;&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Precio&lt;/th&gt;&lt;td&gt;$333.00&lt;/td&gt;&lt;td&gt;$373.00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr class=&quot;is-diferente&quot;&gt;&lt;th scope=&quot;row&quot;&gt;Tamaño&lt;/th&gt;&lt;td&gt;24&quot; curvo R1800&lt;/td&gt;&lt;td&gt;27&quot; IPS&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Frecuencia&lt;/th&gt;&lt;td&gt;144 Hz&lt;/td&gt;&lt;td&gt;144 Hz&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr class=&quot;is-diferente&quot;&gt;&lt;th scope=&quot;row&quot;&gt;Puertos&lt;/th&gt;&lt;td&gt;HDMI, DVI, DisplayPort&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>EncabezadoSeccion · light</h2><iframe style="width:960px;height:160px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estructura&quot; height=140 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;EncabezadoSeccion&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px&quot;&gt;
+  &lt;div class=&quot;pd-encabezado&quot;&gt;
+    &lt;h2 class=&quot;pd-encabezado__titulo&quot;&gt;Ofertas de esta semana&lt;/h2&gt;
+    &lt;p class=&quot;pd-encabezado__lado&quot;&gt;8 productos con precio rebajado &lt;a class=&quot;pd-link&quot; href=&quot;#&quot;&gt;Ver ofertas &lt;span class=&quot;pd-flecha&quot;&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>EncabezadoSeccion · dark</h2><iframe style="width:960px;height:160px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estructura&quot; height=140 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;EncabezadoSeccion&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px&quot;&gt;
+  &lt;div class=&quot;pd-encabezado&quot;&gt;
+    &lt;h2 class=&quot;pd-encabezado__titulo&quot;&gt;Ofertas de esta semana&lt;/h2&gt;
+    &lt;p class=&quot;pd-encabezado__lado&quot;&gt;8 productos con precio rebajado &lt;a class=&quot;pd-link&quot; href=&quot;#&quot;&gt;Ver ofertas &lt;span class=&quot;pd-flecha&quot;&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Galeria · light</h2><iframe style="width:960px;height:480px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=460 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Galeria&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;max-width:460px&quot;&gt;
+  &lt;div class=&quot;pd-galeria&quot;&gt;
+    &lt;ul class=&quot;pd-galeria__miniaturas&quot;&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-current=&quot;true&quot; aria-label=&quot;Foto 1&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Foto 2&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Foto 3&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/laptop-hp-15.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class=&quot;pd-galeria__principal&quot; role=&quot;button&quot; tabindex=&quot;0&quot; aria-label=&quot;Acercar foto&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;Monitor curvo gamer MSI 24 pulgadas&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+var main = document.querySelector(&#x27;.pd-galeria__principal&#x27;), big = main.querySelector(&#x27;img&#x27;);
+document.querySelectorAll(&#x27;.pd-galeria__miniaturas button&#x27;).forEach(function (b) { b.addEventListener(&#x27;click&#x27;, function () {
+  document.querySelectorAll(&#x27;.pd-galeria__miniaturas button&#x27;).forEach(function (o) { o.setAttribute(&#x27;aria-current&#x27;, String(o === b)); });
+  big.src = b.querySelector(&#x27;img&#x27;).src; main.classList.remove(&#x27;is-zoom&#x27;);
+}); });
+function zoom() { main.classList.toggle(&#x27;is-zoom&#x27;); }
+main.addEventListener(&#x27;click&#x27;, zoom);
+main.addEventListener(&#x27;keydown&#x27;, function (e) { if (e.key === &#x27;Enter&#x27; || e.key === &#x27; &#x27;) { e.preventDefault(); zoom(); } });
+main.addEventListener(&#x27;mousemove&#x27;, function (e) { var r = main.getBoundingClientRect(); big.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + &#x27;% &#x27; + ((e.clientY - r.top) / r.height * 100) + &#x27;%&#x27;; });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Galeria · dark</h2><iframe style="width:960px;height:480px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=460 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Galeria&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;max-width:460px&quot;&gt;
+  &lt;div class=&quot;pd-galeria&quot;&gt;
+    &lt;ul class=&quot;pd-galeria__miniaturas&quot;&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-current=&quot;true&quot; aria-label=&quot;Foto 1&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Foto 2&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-lenovo-27.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;button type=&quot;button&quot; aria-label=&quot;Foto 3&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/laptop-hp-15.jpg&quot; alt=&quot;&quot;&gt;&lt;/button&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class=&quot;pd-galeria__principal&quot; role=&quot;button&quot; tabindex=&quot;0&quot; aria-label=&quot;Acercar foto&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;Monitor curvo gamer MSI 24 pulgadas&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+var main = document.querySelector(&#x27;.pd-galeria__principal&#x27;), big = main.querySelector(&#x27;img&#x27;);
+document.querySelectorAll(&#x27;.pd-galeria__miniaturas button&#x27;).forEach(function (b) { b.addEventListener(&#x27;click&#x27;, function () {
+  document.querySelectorAll(&#x27;.pd-galeria__miniaturas button&#x27;).forEach(function (o) { o.setAttribute(&#x27;aria-current&#x27;, String(o === b)); });
+  big.src = b.querySelector(&#x27;img&#x27;).src; main.classList.remove(&#x27;is-zoom&#x27;);
+}); });
+function zoom() { main.classList.toggle(&#x27;is-zoom&#x27;); }
+main.addEventListener(&#x27;click&#x27;, zoom);
+main.addEventListener(&#x27;keydown&#x27;, function (e) { if (e.key === &#x27;Enter&#x27; || e.key === &#x27; &#x27;) { e.preventDefault(); zoom(); } });
+main.addEventListener(&#x27;mousemove&#x27;, function (e) { var r = main.getBoundingClientRect(); big.style.transformOrigin = ((e.clientX - r.left) / r.width * 100) + &#x27;% &#x27; + ((e.clientY - r.top) / r.height * 100) + &#x27;%&#x27;; });
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Insignia · light</h2><iframe style="width:960px;height:108px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estado&quot; height=88 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Insignia&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--descuento&quot;&gt;−43 %&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--stock&quot;&gt;Disponible&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--variante&quot;&gt;2 opciones&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia&quot;&gt;Retiro en 24 h&lt;/span&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Insignia · dark</h2><iframe style="width:960px;height:108px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Estado&quot; height=88 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Insignia&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--descuento&quot;&gt;−43 %&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--stock&quot;&gt;Disponible&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia pd-insignia--variante&quot;&gt;2 opciones&lt;/span&gt;
+  &lt;span class=&quot;pd-insignia&quot;&gt;Retiro en 24 h&lt;/span&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>PanelFiltros · light</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Navegación&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;PanelFiltros&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;max-width:300px&quot;&gt;
+&lt;form class=&quot;pd-filtros&quot; onsubmit=&quot;return false&quot;&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Marca&lt;/legend&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt; Epson &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; HP &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Amazon &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+  &lt;/fieldset&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Precio&lt;/legend&gt;
+    &lt;div class=&quot;pd-rango&quot;&gt;&lt;label&gt;Desde&lt;input class=&quot;pd-campo&quot; inputmode=&quot;numeric&quot; value=&quot;20&quot;&gt;&lt;/label&gt;&lt;label&gt;Hasta&lt;input class=&quot;pd-campo&quot; inputmode=&quot;numeric&quot; value=&quot;400&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+  &lt;/fieldset&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Mostrar&lt;/legend&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Solo ofertas &lt;span class=&quot;pd-check__n&quot;&gt;8&lt;/span&gt;&lt;/label&gt;
+  &lt;/fieldset&gt;
+  &lt;label style=&quot;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--tinta-suave)&quot;&gt;Ordenar por
+    &lt;select class=&quot;pd-campo pd-select&quot;&gt;&lt;option&gt;Recomendados&lt;/option&gt;&lt;option&gt;Precio: menor a mayor&lt;/option&gt;&lt;option&gt;Precio: mayor a menor&lt;/option&gt;&lt;option&gt;Mayor descuento&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>PanelFiltros · dark</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Navegación&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;PanelFiltros&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div style=&quot;padding:24px;max-width:300px&quot;&gt;
+&lt;form class=&quot;pd-filtros&quot; onsubmit=&quot;return false&quot;&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Marca&lt;/legend&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt; Epson &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; HP &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Amazon &lt;span class=&quot;pd-check__n&quot;&gt;4&lt;/span&gt;&lt;/label&gt;
+  &lt;/fieldset&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Precio&lt;/legend&gt;
+    &lt;div class=&quot;pd-rango&quot;&gt;&lt;label&gt;Desde&lt;input class=&quot;pd-campo&quot; inputmode=&quot;numeric&quot; value=&quot;20&quot;&gt;&lt;/label&gt;&lt;label&gt;Hasta&lt;input class=&quot;pd-campo&quot; inputmode=&quot;numeric&quot; value=&quot;400&quot;&gt;&lt;/label&gt;&lt;/div&gt;
+  &lt;/fieldset&gt;
+  &lt;fieldset class=&quot;pd-filtros__grupo&quot;&gt;&lt;legend&gt;Mostrar&lt;/legend&gt;
+    &lt;label class=&quot;pd-check&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Solo ofertas &lt;span class=&quot;pd-check__n&quot;&gt;8&lt;/span&gt;&lt;/label&gt;
+  &lt;/fieldset&gt;
+  &lt;label style=&quot;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--tinta-suave)&quot;&gt;Ordenar por
+    &lt;select class=&quot;pd-campo pd-select&quot;&gt;&lt;option&gt;Recomendados&lt;/option&gt;&lt;option&gt;Precio: menor a mayor&lt;/option&gt;&lt;option&gt;Precio: mayor a menor&lt;/option&gt;&lt;option&gt;Mayor descuento&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;/form&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Precio · light</h2><iframe style="width:960px;height:170px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=150 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Precio&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$223.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$393.00&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-precio pd-precio--grande&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$333.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$403.00&lt;/span&gt;&lt;span class=&quot;pd-precio__nota&quot;&gt;Ahorras $70.00 · Diferido hasta 24 meses con tarjeta&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>Precio · dark</h2><iframe style="width:960px;height:170px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=150 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;Precio&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo pd-demo--col&quot;&gt;
+  &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$223.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$393.00&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-precio pd-precio--grande&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$333.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$403.00&lt;/span&gt;&lt;span class=&quot;pd-precio__nota&quot;&gt;Ahorras $70.00 · Diferido hasta 24 meses con tarjeta&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>TarjetaProducto · light</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;light&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;TarjetaProducto&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;span class=&quot;pd-insignia pd-insignia--descuento&quot;&gt;−17 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;MSI&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Monitor curvo gamer MSI 24&quot; 144 Hz&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;24&quot; curvo&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;144 Hz&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;1 ms&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$333.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$403.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/impresora-epson-3en1.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;Epson&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Impresora Epson 3 en 1 inalámbrica PrecisionCore&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;Wi-Fi&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;Bandeja 150 hojas&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;3 en 1&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$273.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/amazfit-gts-2.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;Amazfit&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Reloj inteligente Amazfit GTS 2&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;AMOLED&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;GPS&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;50 m&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$153.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+<section><h2>TarjetaProducto · dark</h2><iframe style="width:960px;height:540px;border:1px solid #ccd" srcdoc="&lt;!-- @dsCard group=&quot;Comercio&quot; height=520 --&gt;
+&lt;!doctype html&gt;
+&lt;html lang=&quot;es&quot; data-theme=&quot;dark&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;./&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;check/tokens.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;project/components/bundle.css&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;TarjetaProducto&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;pd-demo&quot;&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/monitor-msi-24-curvo.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;span class=&quot;pd-insignia pd-insignia--descuento&quot;&gt;−17 %&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;MSI&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Monitor curvo gamer MSI 24&quot; 144 Hz&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;24&quot; curvo&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;144 Hz&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;1 ms&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$333.00&lt;/span&gt;&lt;span class=&quot;pd-precio__anterior&quot;&gt;$403.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/impresora-epson-3en1.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;Epson&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Impresora Epson 3 en 1 inalámbrica PrecisionCore&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;Wi-Fi&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;Bandeja 150 hojas&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;3 en 1&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$273.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;article class=&quot;pd-tarjeta&quot; style=&quot;width:248px&quot;&gt;
+  &lt;a class=&quot;pd-tarjeta__foto&quot; href=&quot;#&quot; tabindex=&quot;-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;img src=&quot;project/assets/Fotos de producto/amazfit-gts-2.jpg&quot; alt=&quot;&quot;&gt;&lt;/a&gt;
+  &lt;div class=&quot;pd-tarjeta__insignias&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;pd-tarjeta__cuerpo&quot;&gt;
+    &lt;span class=&quot;pd-tarjeta__marca&quot;&gt;Amazfit&lt;/span&gt;
+    &lt;h3 class=&quot;pd-tarjeta__nombre&quot;&gt;&lt;a href=&quot;#&quot;&gt;Reloj inteligente Amazfit GTS 2&lt;/a&gt;&lt;/h3&gt;
+    &lt;ul class=&quot;pd-chips&quot;&gt;&lt;li class=&quot;pd-chip&quot;&gt;AMOLED&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;GPS&lt;/li&gt;&lt;li class=&quot;pd-chip&quot;&gt;50 m&lt;/li&gt;&lt;/ul&gt;
+    &lt;div class=&quot;pd-precio&quot;&gt;&lt;span class=&quot;pd-precio__actual&quot;&gt;$153.00&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;pd-tarjeta__pie&quot;&gt;&lt;label class=&quot;pd-tarjeta__comparar&quot;&gt;&lt;input type=&quot;checkbox&quot;&gt; Comparar&lt;/label&gt;&lt;button class=&quot;pd-btn pd-btn--primario pd-btn--sm&quot; type=&quot;button&quot;&gt;Añadir&lt;/button&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>

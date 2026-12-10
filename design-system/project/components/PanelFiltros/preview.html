@@ -1,0 +1,24 @@
+<!-- @dsCard group="Navegación" height=520 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>PanelFiltros</title></head>
+<body>
+<div style="padding:24px;max-width:300px">
+<form class="pd-filtros" onsubmit="return false">
+  <fieldset class="pd-filtros__grupo"><legend>Marca</legend>
+    <label class="pd-check"><input type="checkbox" checked> Epson <span class="pd-check__n">4</span></label>
+    <label class="pd-check"><input type="checkbox"> HP <span class="pd-check__n">4</span></label>
+    <label class="pd-check"><input type="checkbox"> Amazon <span class="pd-check__n">4</span></label>
+  </fieldset>
+  <fieldset class="pd-filtros__grupo"><legend>Precio</legend>
+    <div class="pd-rango"><label>Desde<input class="pd-campo" inputmode="numeric" value="20"></label><label>Hasta<input class="pd-campo" inputmode="numeric" value="400"></label></div>
+  </fieldset>
+  <fieldset class="pd-filtros__grupo"><legend>Mostrar</legend>
+    <label class="pd-check"><input type="checkbox"> Solo ofertas <span class="pd-check__n">8</span></label>
+  </fieldset>
+  <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--tinta-suave)">Ordenar por
+    <select class="pd-campo pd-select"><option>Recomendados</option><option>Precio: menor a mayor</option><option>Precio: mayor a menor</option><option>Mayor descuento</option></select></label>
+</form>
+</div>
+</body>
+</html>
